@@ -1,0 +1,84 @@
+body {
+    background-color: #f5f5f5;
+    color: #444;
+}
+
+.logo-box {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.buscador-group .form-control {
+    border-radius: 0;
+}
+
+.buscador-group .btn {
+    border-radius: 0;
+    background-color: #fff;
+}
+
+.navbar-dark {
+    background-color: #3d464d !important;
+}
+
+.nav-link {
+    font-size: 14px;
+    padding: 15px 20px !important;
+}
+
+.carousel-item {
+    height: 450px;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.3);
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.offer-card {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    border-radius: 0;
+}
+
+.offer-card::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+.cat-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.card-price {
+    color: #3d464d;
+}
+
+.tiny {
+    font-size: 8px;
+    vertical-align: middle;
+}
+
+.pointer {
+    cursor: pointer;
+}
+
+footer {
+    background-color: #3d464d !important;
+}
+
+.bg-warning {
+    background-color: #ffc107 !important;
+}
+
+.text-warning {
+    color: #ffc107 !important;
+}
